@@ -1,0 +1,6 @@
+{
+  "name": "Email Brain",
+  "description": "Multi-account Gmail triage HUD that turns important emails into short summaries, action items, and daily briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
